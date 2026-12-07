@@ -43,6 +43,12 @@ Konkrétní vizuální podobu digitální cesty a rozložení políček domyslí
 6. Pokračovat tahy v pořadí hráčů, dokud někdo nedojde do cíle.
 7. Oznámit vítěze a příběhový konec.
 
+## První zkušební verze
+
+Webový prototyp je v souboru [`index.html`](index.html). Stáhni/otevři soubor v prohlížeči nebo zapni GitHub Pages pro repo, aby šel hrát jako web.
+
+Prototyp zatím obsahuje: úvodní obrazovku, zadání 2–6 jmen, krátký příběhový úvod a lesní arénu, společnou herní cestu, střídání tahů, animovaný náhodný hod 1–6, přesný hod do cíle a obrazovku vítěze. Konkrétní vlastnosti, políčkové úkoly, odměny a tresty zatím nejsou implementované; doplníme je při společném ladění.
+
 ## Plán práce
 
 | Krok | Práce | Stav | Kontrola |
@@ -51,15 +57,12 @@ Konkrétní vizuální podobu digitální cesty a rozložení políček domyslí
 | 2 | Vymezit rozsah první verze | Probíhá | Jedno zařízení; jedna lesní aréna; určit, zda jsou vlastnosti součástí prototypu |
 | 3 | Navrhnout sadu vlastností a herní smyčku | Čeká | Jsou vlastnosti srozumitelné a férové? |
 | 4 | Navrhnout mapu/cestu a události lesní arény | Čeká | Má cesta pestré, tematické a hratelné události? |
-| 5 | Vybrat technickou podobu a připravit prototyp | Čeká | Umí jiný člověk zahrát krátkou partii bez vysvětlování? |
+| 5 | Vybrat technickou podobu a připravit prototyp | Hotovo – první HTML prototyp v `index.html` | Spustí se v prohlížeči a dovolí dohrát partii? |
 | 6 | Otestovat prototyp, upravit pravidla a připravit první prompt | Čeká | Jsou hlavní pravidla ověřená a prompt má jasný cíl? |
 
 ## Otevřené otázky
 
-- Jaké přesně budou počáteční vlastnosti pro ukázkovou hru a co každá mechanicky změní?
-- Jaké přesně budou čtyři počáteční vlastnosti pro ukázkovou hru a co každá mechanicky změní?
-- Jak dlouhá má být cesta a kolik políček bude v první aréně?
-- Jak dlouhá má být cesta a kolik políček bude v prototypu?
+- Jaké počáteční vlastnosti a události přidáme do další verze?
 - Jak přesně fungují vynechaná kola, posuny a případná smrt/vyřazení před cílem?
 - Jak se ostatní zapojí do žádosti o pomoc: všichni u společného zařízení, nebo jen konkrétní hráč?
 - Jaká bude stylová podoba příběhu a obrazovek?
