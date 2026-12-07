@@ -8,12 +8,16 @@ Hráči se ocitnou v aréně a postupují po cestě. Každý se snaží zvládno
 
 ## Pracovní pravidla
 
-- Před začátkem se zadá počet hráčů a každý zadá své jméno.
+- Na úvodní obrazovce je text „Vítejte v Hunger Games“ a tlačítko „Začít hru“.
+- Hráči zvolí počet účastníků od 2 do 6; hra potom nabídne odpovídající políčka pro zadání jmen.
+- Po potvrzení jmen začne příběhový úvod: „Byli jste vybráni do Hladových her. Přečtěte si svoje vlastnosti.“
 - Úvod příběhu oznámí, že byli vybráni do Hladových her.
 - První verze bude mít **jedno společné zařízení**, které si hráči předávají.
-- Hráči si otevřeně vyberou počáteční vlastnost/původ. Výběr proběhne v pořadí **hráč 4, 3, 2, 1**; první tah hry pak začne **hráčem 1** a pokračuje v běžném pořadí.
+- Každému hráči se postupně náhodně vylosuje počáteční vlastnost z připravené sady, v pořadí od posledního hráče k hráči 1 (například při 6 hráčích: 6 → 5 → 4 → 3 → 2 → 1).
 - Každá vlastnost hráče provází hrou a může ovlivnit příběh nebo herní výhody/nevýhody. Příklady: náskok při útěku; samota bez spojenců.
-- Hráči se střídají. Ve svém tahu hodí kostkou, posunou figurku a hra hned zobrazí událost příslušného políčka.
+- Po vlastnostech se představí lesní aréna krátkou animací a textem „Ať vás provází štěstěna“. Hráči přejdou na startovní políčko; odpočet 3, 2, 1, teď spustí hru, první hraje hráč 1.
+- Hráči se střídají. Ve svém tahu stisknou tlačítko „Hodit kostkou“; čísla 1–6 probliknou a jedno se náhodně vylosuje. Figurka postoupí o daný počet políček a hra zobrazí událost cílového políčka.
+- Pokud by hod hráče posunul za cílové políčko, figurka zůstane stát a tah přejde dalšímu hráči. Hra krátce vysvětlí, že k dosažení cíle je potřeba přesný hod.
 - Každé políčko má vlastní obsah: úkol, odměnu, postih, příběhovou událost nebo klid. Políčka mohou sdílet některé následky, ale nemají se opakovat podle jednoho pevného vzorce.
 - U úkolu hráč poctivě zvolí **Splnil** nebo **Nesplnil**. Kartička/políčko určuje následek; po splnění hráč zůstane stát, pokud text neurčí odměnu. Při nesplnění platí trest uvedený u události.
 - Některé události mohou zapojit jiného hráče: například pronásledovanému může jiný hráč nabídnout pomoc nebo odmítnutí; příběh se podle volby větví.
@@ -33,9 +37,9 @@ Konkrétní vizuální podobu digitální cesty a rozložení políček domyslí
 
 1. Zadat počet hráčů a jména.
 2. Vyprávět úvod o výběru do Hladových her a určit arénu.
-3. Otevřeně vybrat vlastnosti v pořadí hráčů 4 → 3 → 2 → 1.
+3. Náhodně vylosovat vlastnosti postupně od posledního hráče k hráči 1.
 4. Spustit hru; první hraje hráč 1.
-5. Hráč hodí kostkou, posune figurku a vyřeší událost na políčku.
+5. Hráč stiskne tlačítko hodu, vylosuje se číslo 1–6, figurka postoupí a vyřeší se událost; pro vstup do cíle je nutný přesný hod.
 6. Pokračovat tahy v pořadí hráčů, dokud někdo nedojde do cíle.
 7. Oznámit vítěze a příběhový konec.
 
@@ -52,10 +56,10 @@ Konkrétní vizuální podobu digitální cesty a rozložení políček domyslí
 
 ## Otevřené otázky
 
-- Kolik hráčů může hrát v jedné partii?
+- Jaké přesně budou počáteční vlastnosti pro ukázkovou hru a co každá mechanicky změní?
 - Jaké přesně budou čtyři počáteční vlastnosti pro ukázkovou hru a co každá mechanicky změní?
 - Jak dlouhá má být cesta a kolik políček bude v první aréně?
-- Jak se řeší hod přes cílové políčko?
+- Jak dlouhá má být cesta a kolik políček bude v prototypu?
 - Jak přesně fungují vynechaná kola, posuny a případná smrt/vyřazení před cílem?
 - Jak se ostatní zapojí do žádosti o pomoc: všichni u společného zařízení, nebo jen konkrétní hráč?
 - Jaká bude stylová podoba příběhu a obrazovek?
