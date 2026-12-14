@@ -25,6 +25,18 @@ body{background:#050505;color:#e7c56e}
 
 /* Use the Hunger Games typeface throughout the game */
 body,button,input,select,label,.brand,.kicker,.title,.story,.sub,.rules,.pill,.log,.winner,.number{font-family:'Bank Gothic Medium','Bank Gothic','Arial Narrow',Arial,sans-serif!important;letter-spacing:.045em}
+
+/* Each newly opened game screen brings its copy in from the edges */
+.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select){animation-duration:1.05s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.18,.72,.24,1)}
+.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select):nth-child(4n+1){animation-name:screen-enter-left;animation-delay:.08s}
+.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select):nth-child(4n+2){animation-name:screen-enter-right;animation-delay:.18s}
+.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select):nth-child(4n+3){animation-name:screen-enter-top;animation-delay:.28s}
+.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select):nth-child(4n){animation-name:screen-enter-bottom;animation-delay:.38s}
+@keyframes screen-enter-left{from{opacity:0;transform:translateX(-56px)}to{opacity:1;transform:translateX(0)}}
+@keyframes screen-enter-right{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:translateX(0)}}
+@keyframes screen-enter-top{from{opacity:0;transform:translateY(-42px)}to{opacity:1;transform:translateY(0)}}
+@keyframes screen-enter-bottom{from{opacity:0;transform:translateY(42px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.screen.active :is(h1,h2,h3,p,label,button,.kicker,.sub,.rules,.pill,.log,.winner,.roll-panel,.field,select){animation:none!important}}
 </style></head>
 <body><main class="wrap">
 <header class="brand">Příběhová hra</header>
